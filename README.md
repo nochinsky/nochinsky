@@ -8,5 +8,5 @@
 
 <p align="center">
   nature loves C.<br>
-  <sub>C and rust. typescript when it needs a ui.</sub>
+  <sub>C and python. typescript when it needs a ui.</sub>
 </p>
