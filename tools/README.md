@@ -32,6 +32,7 @@ environment; tiny floating-point differences across platforms may affect output.
 
 ## Reuse
 
-The generator and artwork are covered by the repository's [MIT license](../LICENSE).
-You can use and modify them, including commercially; keep the copyright and
-license notice with copies or substantial portions.
+The generator and artwork are under the repository's
+[Apache 2.0 + NO CLAUDE license](../LICENSE): Apache 2.0 terms for everyone
+except Anthropic. You can use and modify them, including commercially; keep the
+license and copyright notice with copies, and note the files you changed.
